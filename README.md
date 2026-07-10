@@ -1,3 +1,4 @@
+Intern ID : CITS4686
 #  AI Loan Approval Predictor & Interactive Dashboard
 
 An end-to-end Machine Learning project that trains a **Random Forest Classifier** to assess loan applicant risk profiles and serves predictions instantly via a responsive **Streamlit** web application dashboard.
